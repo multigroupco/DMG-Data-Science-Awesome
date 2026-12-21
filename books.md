@@ -1,6 +1,7 @@
 ### Data Science
 
 - [Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) - Veri Bilimi temellerini öğrenin.
+- [Coffee Break Python Workbook](https://www.amazon.com/dp/B07WQR91PF) - Veri bilimi ve yazilim icin Python temellerini kisa kod bulmacalariyla pekistiren uygulamali calisma kitabi (Christian Mayer, Ingilizce).
 
 ### Machine Learning
 
